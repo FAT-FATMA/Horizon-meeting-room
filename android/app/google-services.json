@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "166985408842",
+    "project_id": "meeting-room-de4c5",
+    "storage_bucket": "meeting-room-de4c5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:166985408842:android:10e7c88d33bb3b31cf21b3",
+        "android_client_info": {
+          "package_name": "com.example.horizon_meeting_room"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDA8I81BZDHnyP2kDs0Yg9S8hpV9CzKqJo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
